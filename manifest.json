@@ -1,0 +1,13 @@
+{
+  "name": "Combat Tracker",
+  "version": "1.1.0",
+  "manifest_version": 1,
+  "background_url": "./",
+  "action": {
+    "title": "Combat Tracker",
+    "icon": "./icon.svg",
+    "popover": "./popover.html",
+    "height": 520,
+    "width": 380
+  }
+}
