@@ -2,11 +2,11 @@
   "name": "Combat Tracker",
   "version": "1.1.0",
   "manifest_version": 1,
-  "background_url": "./",
+  "background_url": "https://hlobustova9com-beep.github.io/combat-tracker-ext/index.html",
   "action": {
     "title": "Combat Tracker",
-    "icon": "./icon.svg",
-    "popover": "./popover.html",
+    "icon": "https://hlobustova9com-beep.github.io/combat-tracker-ext/icon.svg",
+    "popover": "https://hlobustova9com-beep.github.io/combat-tracker-ext/popover.html",
     "height": 520,
     "width": 380
   }
